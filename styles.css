@@ -217,6 +217,24 @@ video.image-hero {
   object-fit: cover;
 }
 
+/* Hochformat-Bilder in den Café-Einträgen (Klasse .portrait wird per JS gesetzt):
+   komplett sichtbar, nicht beschnitten, auf Mobile und Desktop */
+.cafe-entry .image-blog.portrait {
+  aspect-ratio: auto;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 75vh;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .cafe-entry .image-blog.portrait {
+    max-height: 70vh;
+  }
+}
+
 .profile-img {
   width: 60%;
   margin: 0 0 2% 0;

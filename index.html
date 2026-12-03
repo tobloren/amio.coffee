@@ -157,6 +157,13 @@
       ).join("");
     }
 
+    // Hochformat-Bilder erkennen: werden dann vollständig statt beschnitten gezeigt
+    function markPortrait(img) {
+      if (img.naturalHeight > img.naturalWidth) {
+        img.classList.add("portrait");
+      }
+    }
+
     fetch("posts.json")
       .then(res => {
         if (!res.ok) throw new Error("posts.json not found");
@@ -177,18 +184,19 @@
             return `
               <div class="cafe-entry">
                 <h3>${item.subtitle}</h3>
-                <img src="${item.image}" alt="${item.imageAlt || item.subtitle}" class="image-blog" loading="lazy">
+                <img src="${item.image}" alt="${item.imageAlt || item.subtitle}" class="image-blog" loading="lazy" onload="markPortrait(this)">
                 <div class="blog-text">${paras}</div>
               </div>`;
           }).join("");
 
           const mins = readingTime(post);
           const dateFormatted = formatDate(post.date);
+          const heroPos = post.imagePosition ? ` style="object-position: ${post.imagePosition};"` : "";
 
           container.innerHTML += `
             <article class="blog-container">
               <div class="blog-header">
-                <img src="${post.image}" alt="${post.imageAlt || post.title}" class="image-blog" loading="lazy">
+                <img src="${post.image}" alt="${post.imageAlt || post.title}" class="image-blog"${heroPos} loading="lazy">
                 <div class="blog-header-text">
                   <h2>${post.title}</h2>
                   <div class="blog-meta">
