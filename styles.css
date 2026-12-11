@@ -1,29 +1,4 @@
 /* ============================
-   Lokale Schriften (kein Google-Fonts-Abruf)
-============================ */
-@font-face {
-  font-family: "Montserrat";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("fonts/montserrat-latin-400-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Montserrat";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("fonts/montserrat-latin-600-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Shadows Into Light Two";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("fonts/shadows-into-light-two-latin-400-normal.woff2") format("woff2");
-}
-
-/* ============================
    Farbvariablen & Bootstrap-Overrides
 ============================ */
 :root {
@@ -34,6 +9,7 @@
   --font-body: "Montserrat", sans-serif;
   --font-head: "Shadows Into Light Two", cursive;
   --bs-body-bg: #3F4E4F;
+  --slant: 60px; /* Höhe der schrägen Sektionskanten – fester Wert, unabhängig von der Sektionshöhe */
 }
 
 /* ============================
@@ -176,9 +152,11 @@ a {
 
 /* ============================
    Sections mit Clip-Path-Übergang
+   (feste Pixel-Schräge statt Prozent, damit
+   lange/aufgeklappte Sektionen nicht angeschnitten werden)
 ============================ */
 #amio {
-  clip-path: polygon(0 0, 100% 0, 100% 94%, 0 100%);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--slant)), 0 100%);
   padding-bottom: 100px;
 }
 
@@ -191,8 +169,8 @@ a {
 #Blog {
   background-color: var(--light);
   margin-top: -40px;
-  clip-path: polygon(0 3%, 100% 0, 100% 97%, 0 100%);
-  padding: 80px 0 100px;
+  clip-path: polygon(0 var(--slant), 100% 0, 100% calc(100% - var(--slant)), 0 100%);
+  padding: calc(var(--slant) + 40px) 0 calc(var(--slant) + 60px);
 }
 
 #Blog .container-fluid {
@@ -203,7 +181,8 @@ a {
 #About {
   background-color: var(--mid);
   margin-top: -40px;
-  clip-path: polygon(0 3%, 100% 0, 100% 100%, 0 100%);
+  clip-path: polygon(0 var(--slant), 100% 0, 100% 100%, 0 100%);
+  padding-top: var(--slant);
   padding-bottom: 80px;
 }
 
@@ -240,24 +219,6 @@ video.image-hero {
   display: block;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-}
-
-/* Hochformat-Bilder in den Café-Einträgen (Klasse .portrait wird per JS gesetzt):
-   komplett sichtbar, nicht beschnitten, auf Mobile und Desktop */
-.cafe-entry .image-blog.portrait {
-  aspect-ratio: auto;
-  width: auto;
-  max-width: 100%;
-  height: auto;
-  max-height: 75vh;
-  margin: 0 auto;
-  object-fit: contain;
-}
-
-@media (min-width: 768px) {
-  .cafe-entry .image-blog.portrait {
-    max-height: 70vh;
-  }
 }
 
 .profile-img {
@@ -478,62 +439,3 @@ video.image-hero {
 .social-media:hover {
   color: var(--light);
 }
-
-/* ============================
-   Inline-SVG-Icons (Footer)
-   Icons: Font Awesome Free (CC BY 4.0) – https://fontawesome.com/license/free
-============================ */
-.social-media .icon {
-  width: 1.3em;
-  height: 1.3em;
-  fill: currentColor;
-  vertical-align: -0.28em;
-}
-
-/* ============================
-   Rechtstexte (Impressum, Datenschutz)
-============================ */
-.legal {
-  max-width: 860px;
-  margin: 2rem auto 3rem;
-  padding: 2rem 1.25rem;
-  background-color: var(--light);
-  color: var(--mid);
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
-  text-align: left;
-  font-family: var(--font-body);
-}
-
-@media (min-width: 768px) {
-  .legal {
-    padding: 2.5rem 3rem;
-  }
-}
-
-.legal h1 { margin-bottom: 1rem; }
-.legal h2 { margin-top: 2.2rem; }
-.legal h3 { color: var(--dark); margin-top: 1.6rem; }
-.legal h4 {
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 1.05rem;
-  color: var(--dark);
-  margin-top: 1.2rem;
-}
-.legal p { overflow-wrap: anywhere; }
-.legal a {
-  color: var(--dark);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-.legal a:hover { color: var(--accent); }
-
-.nav-back {
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 0.95rem;
-  color: var(--light);
-  padding: 0.5rem 0.25rem;
-}
-.nav-back:hover { color: var(--accent); }
