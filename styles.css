@@ -1,3 +1,6 @@
+/* Schriften direkt im CSS laden (Absicherung, falls der Link im <head> fehlt) */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Shadows+Into+Light+Two&display=swap");
+
 /* ============================
    Farbvariablen & Bootstrap-Overrides
 ============================ */
@@ -434,6 +437,25 @@ video.image-hero {
   transition: color 0.3s ease;
   text-decoration: none;
   font-family: var(--font-body);
+  font-size: 1.4rem;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Text-Links im Footer etwas kleiner als die Icons */
+a.social-media[href$=".html"] {
+  font-size: 1rem;
+}
+
+/* Icon-Größe fest begrenzen – greift auch, wenn Font Awesome als SVG rendert */
+.social-media svg,
+#footer svg {
+  width: 1.4rem !important;
+  height: 1.4rem !important;
+  max-width: 1.4rem;
+  max-height: 1.4rem;
+  fill: currentColor;
+  vertical-align: middle;
 }
 
 .social-media:hover {
