@@ -6,7 +6,7 @@
     "date": "2026-12-02",
     "country": "Canada",
     "tags": ["canada", "road-trip", "specialty-coffee", "nova-scotia"],
-    "image": "images/byron.jpeg",
+    "image": "images/byron.webp",
     "imagePosition": "50% 52%",
     "imageAlt": "Byron café in Halifax, Nova Scotia with red bistro chairs on the patio and surfboards inside the garage door",
     "excerpt": "Three provinces, one truck camper, and a coastline that loves its dark roast. A September road trip through Nova Scotia, Prince Edward Island and New Brunswick – five stops, five cups, one honest verdict.",
@@ -14,31 +14,31 @@
     "content": [
       {
         "subtitle": "Byron – Agricola Street, Halifax",
-        "image": "images/byron.jpeg",
+        "image": "images/byron.webp",
         "imageAlt": "White two-storey building with red BYRON sign, red patio furniture and wooden benches in Halifax",
         "text": "Byron on Agricola Street in Halifax is the kind of place you spot from the street and immediately want to sit down in. White clapboard, black window frames, a red sign, and a patio full of bright red bistro chairs and chunky timber benches.\n\nTheir tagline is Coffee + Surf, and they mean it: the garage door was rolled up, with surfboards leaning against the wall inside. The idea behind the place is sunny days, coffee, community, good friends and waiting for the perfect wave – not a bad philosophy for a café in the North Atlantic.\n\nThere was a water bowl out front for four-legged visitors, and a dog already napping under one of the tables. It felt like a neighbourhood living room that happens to serve coffee. Come early, grab a red chair in the morning light, and take your time."
       },
       {
         "subtitle": "Have Fun Coffee Roasters – The Big Sipper",
-        "image": "images/have-fun-big-sipper.jpeg",
+        "image": "images/have-fun-big-sipper.webp",
         "imageAlt": "Green bag of Have Fun Coffee Roasters The Big Sipper from Huila, Colombia next to a steel tumbler on the back of a truck camper",
         "text": "Sometimes the packaging does half the selling. The Big Sipper from Have Fun Coffee Roasters comes in a lime-green bag with an astronaut holding a coffee mug, a UFO in the corner, and a sticker on top that simply says: have fun.\n\nInside is a Colombian from Huila, with notes on the label of pear, almond brittle, orange and milk chocolate. I enjoyed it at the back of the truck camper in the low evening sun, a cold can waiting nearby.\n\nAmong the more approachable roasts of the trip – sweet, round and easy-drinking. Exactly what you want at the end of a long driving day."
       },
       {
         "subtitle": "Just Us Coffee Roasters – Hortonville",
-        "image": "images/roastery.jpeg",
+        "image": "images/roastery.webp",
         "imageAlt": "Large industrial drum roaster at Just Us Coffee Roasters in Hortonville with burlap sacks of green coffee stacked in the background",
         "text": "As a hobby roaster, I can't walk past a roastery window without stopping. Just Us Coffee Roasters in Hortonville did not disappoint.\n\nA full-size drum roaster takes up the room, with a big hopper above it and a wide cooling tray in front. Behind it, stacks of burlap sacks of green coffee wait their turn, and rows of bins and racks line the walls.\n\nIt's a very different world from my garage setup. Seeing production at this scale puts the whole East Coast dark-roast culture into perspective – this is coffee made for volume, for consistency, and for a loyal local customer base."
       },
       {
         "subtitle": "North Mountain Fine Coffees – Berwick, Nova Scotia",
-        "image": "images/north-mountain.jpeg",
+        "image": "images/north-mountain.webp",
         "imageAlt": "Wall of wooden shelves stocked with North Mountain Fine Coffees bags, plants and woven baskets",
         "text": "If you want to understand East Coast coffee in one picture, look at this wall. North Mountain Fine Coffees in Berwick has it all laid out on tidy wooden shelves: French Roast Dark, Vienna Roast Dark, High-Test Espresso, Red Velvet Espresso, Oxbow, Mustang, a Natural Water Decaf, and a Colombia Medium.\n\nThe names say it all. This is a region that knows what it likes, and it likes it dark. The branding is gorgeous – letterpress-style labels on kraft bags, five-pound bags stacked beside the small ones, plants and woven baskets on top.\n\nThe Colombia Medium and the Papua New Guinea were the lightest options on the wall, and I'd start there. But the real treat is the shop itself: warm, proud, and unmistakably local."
       },
       {
         "subtitle": "Receiver Coffee – Cavendish, PEI",
-        "image": "images/honduras-celia-portillo.jpeg",
+        "image": "images/honduras-celia-portillo.webp",
         "imageAlt": "Black bag of Receiver Coffee Honduras Celia Portillo beside two insulated tumblers in a cup holder on the hood of a camper",
         "text": "The last cup of the trip came with a view. Two tumblers in a cardboard cup holder, a black bag on the hood, and a big blue Island sky behind it.\n\nReceiver Coffee from Cavendish on Prince Edward Island had this Honduras from Celia Portillo – La Pacaya farm, Selguapa region, Bourbon variety, Anaerobic Washed. The label promises strawberry, cacao, floral and juicy, and for once the roast level let those notes through.\n\nIt was the brightest and most fruit-forward bag I found on the entire trip, and a reminder that if you look a little harder, the East Coast has specialty coffee waiting for you too."
       }
@@ -51,26 +51,26 @@
     "date": "2026-02-10",
     "country": "Australia",
     "tags": ["australia", "specialty-coffee", "city-guide", "brisbane"],
-    "image": "images/Brisbane.jpg",
+    "image": "images/Brisbane.webp",
     "imageAlt": "Coffee street scene in Brisbane, Queensland, Australia",
     "excerpt": "A journey through Brisbane's vibrant coffee culture – hidden gems, small-batch roasters, and must-visit spots in Queensland's capital.",
     "intro": "Welcome to Brisbane – a city where great coffee and warm sunshine go hand in hand.\n\nIf you've ever found yourself craving a truly great flat white while soaking up the Australian sun, you're in the right place.\n\nIn this guide, I'll take you through Brisbane's bustling coffee scene, uncovering hidden gems and must-visit spots.\n\nSo grab your cup, settle in, and let's dive into the rich and aromatic world of Brisbane's coffee culture.",
     "content": [
       {
         "subtitle": "Industry Beans – Newstead",
-        "image": "images/IndustryBeans.jpg",
+        "image": "images/IndustryBeans.webp",
         "imageAlt": "Interior of Industry Beans café in Newstead, Brisbane",
         "text": "Nestled in the heart of Newstead, Industry Beans is a must-visit for coffee enthusiasts.\n\nKnown for roasting their beans in small batches, this cafe boasts three roasteries across Australia, each with its unique espresso blend.\n\nWhether you're a seasoned coffee lover or a curious newcomer, Industry Beans provides a refined and memorable coffee experience."
       },
       {
         "subtitle": "Edward Cafe – Brisbane CBD",
-        "image": "images/Edward.jpg",
+        "image": "images/Edward.webp",
         "imageAlt": "Cozy interior of Edward Cafe in Brisbane's Central Business District",
         "text": "Situated in the bustling Central Business District, Edward Cafe is a gem for both coffee lovers and foodies alike.\n\nBesides serving outstanding coffee, this cafe offers delicious sandwiches that make for a perfect lunch break or mid-afternoon snack.\n\nThe friendly atmosphere and prime location make it an ideal spot to unwind and indulge in some of Brisbane's finest brews and bites."
       },
       {
         "subtitle": "Bear Bones Coffee – Fortitude Valley",
-        "image": "images/BearBones.jpg",
+        "image": "images/BearBones.webp",
         "imageAlt": "Coffee roasting setup at Bear Bones Coffee in Fortitude Valley, Brisbane",
         "text": "A visit to Bear Bones Coffee in Fortitude Valley is a must for those who appreciate the art of coffee roasting.\n\nIn the summer months, they roast their beans early in the morning before the heat sets in, ensuring the freshest flavours.\n\nOne of the highlights at Bear Bones is the Barista Breakfast, which includes an espresso, a batch brew, and a flat white.\n\nThe batch brew from Honduras is a sensation, while the Papua New Guinea espresso is remarkably fruity and complex."
       }
@@ -83,38 +83,38 @@
     "date": "2026-05-11",
     "country": "Australia",
     "tags": ["australia", "specialty-coffee", "city-guide", "adelaide"],
-    "image": "images/Adelaide.jpg",
+    "image": "images/Adelaide.webp",
     "imageAlt": "Turkish eggs breakfast dish at Exchange café in Adelaide's East End",
     "excerpt": "From the East End to Glenelg, Port Adelaide to Soho – a week of chasing extraordinary cups across the city. Five stops. Five very different expressions of what specialty coffee can be.",
     "intro": "From the East End to Glenelg, Port Adelaide to Soho – a week of chasing extraordinary cups across the city.\n\nAdelaide rarely makes the headlines next to Melbourne or Sydney, and that's exactly its advantage: roasters with nothing to prove, baristas happy to talk origin for ten minutes, and an espresso with a coconut note I'm still thinking about.\n\nFive stops. Five very different expressions of what specialty coffee can be.",
     "content": [
       {
         "subtitle": "Exchange – East End, Adelaide CBD",
-        "image": "images/exchange-turkish-eggs.jpg",
+        "image": "images/exchange-turkish-eggs.webp",
         "imageAlt": "Turkish eggs with whipped yoghurt and chilli oil at Exchange café, Adelaide",
         "text": "You start here. You always start here. Exchange has held its own as one of the city's finest for over a decade – ranked 37th in the World's 100 Best Coffee Shops in its inaugural year.\n\nThe Turkish Eggs arrived first: poached eggs over whipped yoghurt, charred broccolini, grilled sourdough, dukkah and chilli oil. Produce-driven, well-considered. The food earns its place alongside the coffee – that's rare.\n\nThe filter was an Ecuador Single Origin from the Hakuna Matata region – Typica, Washed, Light roast, 1350 masl. Cranberry acidity present but never pushy. Clean, bright, deeply reliable."
       },
       {
         "subtitle": "Ember Specialty Coffee Lab",
-        "image": "images/ember.jpg",
+        "image": "images/ember.webp",
         "imageAlt": "Clean, minimal exterior of Ember Specialty Coffee Lab in Adelaide",
         "text": "Ember is doing something different. The fit-out is spare and considered – clean lines, natural light, the energy of a place that takes itself seriously without being precious about it.\n\nThe espresso was a Rafael Vinhal LOT456 – Catuai & Icatu from Vinhal Farm in Cerrado Mineiro, Brazil. Anaerobic Natural, SCA 86. Presented on a card at the table.\n\nThe coconut note was unmistakable – not added, not milk-based, just what the bean does. Wrapped in milk chocolate and vanilla sweetness, one of the most complete espressos of the week."
       },
       {
         "subtitle": "The Dutchman – Port Adelaide",
-        "image": "images/dutchman-flat-white.jpeg",
+        "image": "images/dutchman-flat-white.webp",
         "imageAlt": "A perfectly poured flat white with tulip latte art at The Dutchman, Port Adelaide",
         "text": "Port Adelaide doesn't get enough credit. The Dutchman is a proper neighbourhood café doing proper coffee – no theatre, no fuss.\n\nThe double-shot flat white arrived with a tulip pour that looked too good to drink. Didn't hesitate anyway. The milk texture was exceptional – silky microfoam that integrates completely. The espresso underneath punched through with full body and a clean finish.\n\nSometimes the straightforward cup is the most satisfying one of the week."
       },
       {
         "subtitle": "Closer – Glenelg",
-        "image": "images/closer-burundi-mutana.jpeg",
+        "image": "images/closer-burundi-mutana.webp",
         "imageAlt": "Burundi Mutana filter coffee served on a steel tray at Closer café in Glenelg",
         "text": "Glenelg doesn't feel like a specialty coffee destination – which is exactly why Closer is such a find. Glen and Sunny run this place, and they are genuinely two of the nicest people you'll meet behind a bar.\n\nAnd Closer is just one part of their world – they also run a record store and a hair salon. Culture, community, coffee, all under one roof.\n\nThe Burundi Mutana from the Long Miles Project – Kayanza, Bourbon, 2100 masl, Natural – served on a steel tray with a glass server and an information tube with the full origin story. As the cup cooled, strawberry and blueberry came forward unmistakably."
       },
       {
         "subtitle": "Soho",
-        "image": "images/soho-hot-donna.jpeg",
+        "image": "images/soho-hot-donna.webp",
         "imageAlt": "Pour over coffee being brewed on the Hot Donna roaster machine at Soho, Adelaide",
         "text": "The week ends here – and Soho earns the closer. What makes it special isn't just the coffee in the cup – it's that they roast their own. The Phantom Series machine out the back, Hot Donna, is doing serious work.\n\nKenya Single Origin, pour over, 18g to 300ml. Three-stage pour: 50ml bloom, up to 100ml, then the rest. The acidity was beautifully balanced – bright, structured, with sugar cane notes emerging properly as the cup cooled.\n\nWait for it to cool. That's when the sugar cane notes come forward properly."
       }
@@ -127,32 +127,32 @@
     "date": "2025-04-23",
     "country": "Australia",
     "tags": ["australia", "specialty-coffee", "city-guide", "perth"],
-    "image": "images/perthskyline.jpeg",
+    "image": "images/perthskyline.webp",
     "imageAlt": "Perth skyline from the Swan River, Western Australia",
     "excerpt": "Four very different rooms, one obsession. Perth's west coast coffee culture runs deeper than you'd expect – from fermented naturals to industry-cool roasteries and the short mac as a local institution.",
     "intro": "Perth operates on its own frequency. Cut off from the rest of Australia by thousands of kilometres of nothing, the city has developed its own coffee culture – one that takes the short mac seriously, ferments things in red wine, and puts a Probat roaster in the middle of the room like it belongs there.\n\nFour stops. Four very different expressions of what's happening on the west coast.",
     "content": [
       {
         "subtitle": "Coccolicco",
-        "image": "images/coccolicco.jpeg",
+        "image": "images/coccolicco.webp",
         "imageAlt": "Interior of Coccolicco café in Perth",
         "text": "Three South Korean women run this place, and they run it well. The energy is warm, the detail is considered, and the menu reflects something genuine rather than trend-chasing.\n\nCoccolicco leans into WA café culture without apology – the short mac and long mac are on the board as they should be, served with the kind of confidence that comes from knowing exactly who you're making coffee for.\n\nIt's the sort of place that earns regulars quietly."
       },
       {
         "subtitle": "Offshot",
-        "image": "images/offshot.jpeg",
+        "image": "images/offshot.webp",
         "imageAlt": "Wine yeast fermented Natcha coffee at Offshot café in Perth",
         "text": "Offshot is where things get interesting. The cup that stopped everything: the Natcha from West Java – a blend of Sigararutang, Linea S 795 and Ateng Super from Mt Pangrango at 1350 masl, processed as a Red Wine Carbonic Maceration over 36 hours.\n\nPrepared using a thermal shock method – the temperature is deliberately dropped mid-extraction, collapsing the brew into something concentrated and structurally unusual. The result lands somewhere between coffee and natural wine: white peach, rose tea, vanilla slice. Fragrant, layered, completely unlike anything else on the trip.\n\nThe kind of cup you don't explain to someone. You just hand it to them."
       },
       {
         "subtitle": "Good Things",
-        "image": "images/goodthings.jpeg",
+        "image": "images/goodthings.webp",
         "imageAlt": "Busy espresso bar at Good Things café in Perth",
         "text": "Good Things is always moving. The room hums – orders, grinders, conversation – and the coffee keeps pace without breaking down under the pressure.\n\nThe espresso is the thing. And then the flat white, which takes that espresso and does everything right with the milk. Clean, full, properly integrated. No complaints, no caveats.\n\nSome places earn their crowds. Good Things is one of them."
       },
       {
         "subtitle": "Grouch",
-        "image": "images/grouch.jpeg",
+        "image": "images/grouch.webp",
         "imageAlt": "Probat roaster inside Grouch café in Perth with industrial interior",
         "text": "Grouch commits to the bit. The fit-out is industrial without being self-conscious about it – raw materials, open ceiling, the kind of space that doesn't need decoration because the Probat roaster sitting in the middle of the room is already doing that job.\n\nThe Ethiopia Rachia was on. Sourced from 350+ farmers in the Yirgacheffe, Idido district – ripe cherries delivered to the Gizat washing station, hand-sorted, dried over 15–20 days on raised African beds with careful airflow and daily turning. Stored at 11.5–12% moisture before final sorting by colour, density and screen size.\n\nAll of that work arrives in the cup as something unmistakably fruit-forward – the terroir of Yirgacheffe doing exactly what it's supposed to."
       }
