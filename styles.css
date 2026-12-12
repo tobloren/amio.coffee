@@ -1,5 +1,29 @@
-/* Schriften direkt im CSS laden (Absicherung, falls der Link im <head> fehlt) */
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Shadows+Into+Light+Two&display=swap");
+/* ============================
+   Schriften (lokal aus /fonts, kein Abruf bei Google)
+============================ */
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/montserrat-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/montserrat-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Shadows Into Light Two";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/shadows-into-light-two-latin-400-normal.woff2") format("woff2");
+}
 
 /* ============================
    Farbvariablen & Bootstrap-Overrides
@@ -447,17 +471,92 @@ a.social-media[href$=".html"] {
   font-size: 1rem;
 }
 
-/* Icon-Größe fest begrenzen – greift auch, wenn Font Awesome als SVG rendert */
-.social-media svg,
-#footer svg {
-  width: 1.4rem !important;
-  height: 1.4rem !important;
-  max-width: 1.4rem;
-  max-height: 1.4rem;
+/* Inline-SVG-Icons (Instagram, Mail) */
+.social-media .icon,
+.social-media svg {
+  width: 1.4rem;
+  height: 1.4rem;
   fill: currentColor;
   vertical-align: middle;
 }
 
 .social-media:hover {
   color: var(--light);
+}
+
+/* ============================
+   Hochformat-Bilder in Artikeln (per JS: .portrait)
+   Werden vollständig statt beschnitten gezeigt
+============================ */
+.cafe-entry .image-blog.portrait {
+  aspect-ratio: auto;
+  width: auto;
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+/* ============================
+   Rechtliche Seiten (Impressum, Datenschutz)
+============================ */
+.nav-back {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--light);
+  transition: color 0.3s ease;
+}
+
+.nav-back:hover {
+  color: var(--accent);
+}
+
+.legal {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+  color: var(--light);
+  font-family: var(--font-body);
+  line-height: 1.75;
+}
+
+.legal h1 {
+  padding-bottom: 1rem;
+}
+
+.legal h2 {
+  margin-top: 2.5rem;
+}
+
+.legal h3 {
+  color: var(--light);
+  margin-top: 1.75rem;
+}
+
+.legal h4 {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 1.25rem;
+}
+
+.legal a {
+  color: var(--accent);
+  word-break: break-word;
+}
+
+.legal a:hover {
+  color: var(--light);
+}
+
+.legal ul {
+  padding-left: 1.25rem;
+}
+
+.legal li {
+  margin-bottom: 0.5rem;
 }
