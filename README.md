@@ -11,7 +11,7 @@ Kaffee-Reiseblog von Tobias – statische Seite, gehostet über GitHub und Cloud
 | `posts.json` | Alle Blogartikel (Inhalt, Bilder, Tags) |
 | `styles.css` | Komplettes Design |
 | `impressum.html`, `datenschutz.html` | Rechtliche Seiten |
-| `images/` | Fotos (`.webp` werden ausgeliefert, `.jpg`/`.jpeg` sind die Originale) |
+| `images/` | Fotos als `.webp` (Originale liegen nicht im Repo, nur lokal aufbewahren), `og/` = Vorschaubilder fürs Teilen |
 | `fonts/`, `vendor/` | Lokal gehostete Schriften und Bootstrap (kein Abruf bei Drittanbietern) |
 | `tools/optimize_images.py` | Verkleinert Fotos und wandelt sie in WebP um |
 | `tools/build_posts.py` | Erzeugt aus `posts.json` die Artikelseiten in `blog/`, Vorschaubilder in `images/og/`, `sitemap.xml` und `robots.txt` |
@@ -19,7 +19,7 @@ Kaffee-Reiseblog von Tobias – statische Seite, gehostet über GitHub und Cloud
 
 ## Neuen Artikel hinzufügen
 
-1. Fotos in `images/` legen (Originale als JPG/JPEG).
+1. Fotos als JPG/JPEG vorübergehend in `images/` legen (nach der Umwandlung nur lokal aufbewahren, nicht committen).
 2. Bilder optimieren (im Repo-Hauptordner):
    ```
    pip3 install Pillow
