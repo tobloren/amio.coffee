@@ -75,6 +75,7 @@ fetch("posts.json")
             <button class="btn btn-primary" onclick="togglePost('${post.city}', this)" aria-expanded="false">
               Dive in ↓
             </button>
+            <a class="btn btn-link read-link" href="blog/${post.slug}.html">Open as page →</a>
           </div>
           <div id="${post.city}" class="post-content" aria-hidden="true">
             ${contentHTML}

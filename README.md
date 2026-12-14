@@ -14,6 +14,8 @@ Kaffee-Reiseblog von Tobias – statische Seite, gehostet über GitHub und Cloud
 | `images/` | Fotos (`.webp` werden ausgeliefert, `.jpg`/`.jpeg` sind die Originale) |
 | `fonts/`, `vendor/` | Lokal gehostete Schriften und Bootstrap (kein Abruf bei Drittanbietern) |
 | `tools/optimize_images.py` | Verkleinert Fotos und wandelt sie in WebP um |
+| `tools/build_posts.py` | Erzeugt aus `posts.json` die Artikelseiten in `blog/`, Vorschaubilder in `images/og/`, `sitemap.xml` und `robots.txt` |
+| `blog/` | Eine eigene Seite pro Artikel (wird automatisch erzeugt, nicht von Hand ändern) |
 
 ## Neuen Artikel hinzufügen
 
@@ -30,7 +32,11 @@ Kaffee-Reiseblog von Tobias – statische Seite, gehostet über GitHub und Cloud
    Jeder Eintrag in `content` hat `subtitle`, `image`, `imageAlt` und `text`.
    Absätze werden mit `\n\n` getrennt.
 4. Optional: `imagePosition` (z. B. `"50% 52%"`) legt den Bildausschnitt des Titelbilds fest.
-5. Committen und pushen – die Seite aktualisiert sich nach ein bis zwei Minuten.
+5. Artikelseiten, Sitemap und Vorschaubilder neu erzeugen:
+   ```
+   python3 tools/build_posts.py
+   ```
+6. Committen und pushen (inklusive der neuen Dateien in `blog/`, `images/og/` und `sitemap.xml`). Die Seite aktualisiert sich nach ein bis zwei Minuten. 
 
 ## Lokal ansehen
 
